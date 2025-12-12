@@ -1,0 +1,348 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  transition: 0.3s ease-in-out;
+}
+h1, h2, h3 {
+  font-weight: 600;
+}
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+  --subtext: #444444;
+  --accent: #0A66C2;
+  --card-bg: #f9f9f9;
+  --border: #e5e5e5;
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+nav, footer {
+  background: var(--card-bg) !important;
+}
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(to bottom right, rgba(10, 102, 194, 0.13), transparent);
+  backdrop-filter: blur(4px);
+}
+.hero-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #ffffff;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.18);
+}
+.hero {
+  min-height: 85vh;
+  padding-top: 120px;
+}
+.hero h1 {
+  font-size: 2.6rem;
+  font-weight: 600;
+}
+.hero p {
+  font-size: 1.25rem;
+}
+.hero-cta .btn {
+  min-width: 160px;
+}
+.section-title {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--accent);
+}
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+}
+.btn-primary {
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+.navbar-toggler {
+  display: none !important;
+}
+#education .edu-header {
+  max-width: 600px;
+}
+#education .edu-pill {
+  font-size: 0.85rem;
+  padding: 0.3rem 0.9rem;
+}
+#education .edu-icon {
+  font-size: 1.6rem;
+}
+.edu-tabs .nav-link {
+  padding: 0.45rem 1.5rem;
+  margin-right: 0.25rem;
+  border-radius: 999px 999px 0 0;
+}
+#education .tab-content {
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+}
+#skills .badge-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+#skills h5 {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text);
+}
+.skill-badge {
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  border-radius: 30px;
+  cursor: default;
+  transition: 0.2s ease;
+}
+.skill-badge:hover {
+  transform: translateY(-3px);
+  opacity: 0.85;
+}
+.skills-box {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+}
+.skill-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.skill-badge {
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  transition: 0.2s ease;
+  border: 1px solid transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.skill-badge:hover {
+  transform: translateY(-3px);
+  opacity: 0.85;
+}
+@media(max-width: 768px) {
+  .row.g-5 {
+    row-gap: 30px;
+  }
+}
+.skills-tabs {
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 999px;
+  background: #f5f5f5;
+}
+.skills-tab {
+  border: none;
+  background: transparent;
+  padding: 6px 18px;
+  font-size: 0.9rem;
+  border-radius: 999px;
+  color: #555;
+  transition: 0.2s;
+}
+.skills-tab.active {
+  background: #111;
+  color: #fff;
+}
+.skills-tab:focus {
+  outline: none;
+}
+.skill-card {
+  border-radius: 16px;
+  border: 1px solid #e5e5e5;
+  background: #ffffff;
+  padding: 18px 20px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.05);
+  transition: 0.25s ease;
+}
+.skill-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+}
+.skill-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  margin-right: 10px;
+}
+.skill-pill-row {
+  margin-top: 8px;
+}
+.skill-pill {
+  display: inline-block;
+  padding: 4px 10px;
+  margin: 3px 5px 0 0;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  background: #f5f5f5;
+  border: 1px solid #dddddd;
+}
+.interest-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  margin: auto;
+  transition: 0.25s ease;
+}
+.interest-item:hover .interest-icon {
+  background: #0A66C2;
+  color: #fff;
+  transform: translateY(-4px);
+}
+.interest-carousel {
+  max-width: 950px;
+  margin: auto;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+.carousel-indicators button {
+  width: 10px !important;
+  height: 10px !important;
+  border-radius: 50%;
+  background-color: #999 !important;
+}
+.carousel-indicators .active {
+  background-color: #0A66C2 !important;
+}
+.interest-carousel {
+  max-width: 900px;        
+  height: 580px;           
+  margin: auto;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+.interest-carousel img {
+  height: 580px;
+  width: 100%;
+  object-fit: cover;       
+  object-position: center; 
+}
+.interest-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin: auto;
+  color: #000;        
+  transition: 0.25s ease;
+}
+.interest-icon:hover {
+  background: var(--accent);
+  color: white;
+  transform: translateY(-4px);
+}
+.project-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  padding: 25px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.25s ease;
+  height: 100%;
+}
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+.project-card h5 {
+  margin-bottom: 8px;
+}
+.tech-stack span {
+  display: inline-block;
+  padding: 5px 12px;
+  background: var(--border);
+  margin: 4px 3px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: var(--text);
+}
+.modal-content {
+  border-radius: 16px;
+  background: var(--card-bg);
+  color: var(--text);
+}
+.modal-content .tech-stack span {
+  background: var(--border);
+}
+.edu-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.edu-tabs .nav-link {
+  color: #000 !important;
+  font-weight: 500;
+}
+.edu-tabs .nav-link.active {
+  color: #000 !important;
+  font-weight: 600;
+  border-bottom: 2px solid #000 !important;
+}
+.edu-tabs .nav-link:hover {
+  color: #000 !important;
+}
+.skills-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+.skills-tab {
+  padding: 8px 22px;
+  border: 1px solid #000;
+  background: transparent;
+  color: #000 !important;
+  border-radius: 40px;
+  font-weight: 500;
+  transition: 0.25s ease;
+}
+.skills-tab:hover {
+  background: #000;
+  color: #fff !important;
+}
+.skills-tab.active {
+  background: #000;
+  color: #fff !important;
+  border-color: #000;
+}
+#contact .form-floating > label {
+  color: #000 !important;
+  opacity: 1 !important;
+}
+#contact .form-control {
+  color: #000;
+}
